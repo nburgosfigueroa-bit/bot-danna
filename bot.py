@@ -171,7 +171,7 @@ TIPOS_TRABAJO = [
 
 MENU_PRINCIPAL = ReplyKeyboardMarkup(
     [["📋 Nueva Solicitud", "📊 Mis Solicitudes"],
-     ["📥 Exportar Excel", "❓ Ayuda"]],
+     ["❓ Ayuda"]],
     resize_keyboard=True
 )
 
